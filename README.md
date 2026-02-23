@@ -97,10 +97,10 @@ This project is compatible with the MiniTeensy Synth box. See those full build d
     │  7  │ enc5 DT             │ 19  │ SCL (LCD I2C) 
     │  8  │ enc4 CLK            │ 18  │ SDA (LCD I2C) 
     │  9  │ enc4 DT             │ 17  │ enc18 CLK 
-    │ 10  │ enc8 CLK            │ 16  │ enc18 DT 
+    │ 10  │ enc8 CLK            │ 16  │ Menu Encoder SW (Button))
     │ 11  │ enc8 DT             │ 15  │ Menu Encoder DT 
     │ 12  │ enc7 CLK            │ 14  │ Menu Encoder CLK 
-    └─────┘                     │ 13  │ Menu Encoder SW 
+    └─────┘                     │ 13  │ Blank (LED Pin)
                                 └─────┘
     │ 24  │ enc7 DT             │ 41  │ enc14 DT  
     │ 25  │ enc6 CLK            │ 40  │ enc20 CLK 
@@ -113,7 +113,7 @@ This project is compatible with the MiniTeensy Synth box. See those full build d
     │ 32  │ enc17 DT            │ 33  │ enc13 DT  
     └─────┘                     │     │
                                 │ 50  │ enc14 CLK (Under the Teensy)
-                                │ 51  │
+                                │ 51  │ enc18 DT  (Under the Teensy)
                                 │ 52  │
                                 └─────┘
 ```
@@ -125,7 +125,7 @@ Perfect for testing or easier builds:
 ```
 Menu Encoder Pin    →  Teensy 4.1 Pin    │  Function
 ─────────────────────────────────────────┼─────────────
-SW (Push Button)    →  13                │  Menu Select
+SW (Push Button)    →  16                │  Menu Select
 CLK                 →  14                │  Rotary Clock
 DT                  →  15                │  Rotary Data  
 VCC                 →  3.3V              │  Power (3.3V)
@@ -321,4 +321,4 @@ This project directly incorporates Teensy implementations from community-driven 
 This project is open source with multiple licenses depending on the synthesis engines used. Please see individual project folders and the acknowledgements above for specific license information. All original code contributions are licensed under GPL v3.0 unless otherwise specified.
 
 ---
-*This project was developed with assistance from [Claude Code](https://code.claude.com/docs/en/overview).*
+*This project was developed with assistance from [Claude Code](https://code.claude.com/docs/en/overview) *
